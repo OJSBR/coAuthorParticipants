@@ -5,7 +5,7 @@
 # back at the end.
 set +e
 
-npx cypress run  --headless --browser chrome  --config '{"specPattern":["plugins/generic/coAuthorParticipants/cypress/tests/functional/*.cy.js"]}'
+npx cypress run  --headless --browser electron  --config '{"specPattern":["plugins/generic/coAuthorParticipants/cypress/tests/functional/*.cy.js"]}'
 status=$?
 
 # The PHP suite runs the path the wizard takes (Repo::submission()->submit()) and
